@@ -1,4 +1,4 @@
-# 介绍
+## 模块
 
 Nginx 通过配置文件将客户端请求映射到一个 **location block**（location 是 Nginx 配置中的一个指令，用于 URL 匹配），而在这个 **location** 中所配置的每个指令将会启动不同的模块去完成相应的工作。
 
