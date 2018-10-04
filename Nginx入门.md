@@ -12,4 +12,18 @@ Nginx 通过配置文件将客户端请求映射到一个 **location block**（l
 - 程序文件在`/usr/sbin/nginx`
 - 日志放在了`/var/log/ngin`x中
 - `/etc/init.d/`下创建了启动脚本`nginx`
-- 虚拟主机的目录设置在了`/var/www/nginx-default` 
+- 虚拟主机的目录设置在了`/var/www/nginx-default` **(有的版本默认的虚拟主机的目录设置在了`/var/www`, 请参考`/etc/nginx/sites-available`里的配置)**
+
+## 启动
+
+```sh
+sudo /etc/init.d/nginx start
+```
+
+## 常用命令
+
+|              命令 | 用法                      |
+|------------------:|:--------------------------|
+|        `nginx -t` | 检查 `nginx.conf`配置文件 |
+| `nginx -s reload` | 重启                      |
+|   `nginx -s stop` | 停止                      |
