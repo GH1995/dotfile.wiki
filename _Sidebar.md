@@ -1,7 +1,7 @@
 # 目录
 ## Nginx
 
-- [Nginx入门教程]()
+- [Nginx入门](https://github.com/GH1995/dotfile/wiki/Nginx%E5%85%A5%E9%97%A8)
 - [虚拟主机配置]()
 - [日志管理]()
 - [Location配置与ReWrite语法]()
